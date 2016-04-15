@@ -4,11 +4,10 @@ Here are some helpful tips for our project:
 
 1. Install stemming module: 
 
-   download stemming-1.0.tar
+   1.1 download stemming-1.0.tar
 
-   unzip stemming-1.0.tar, and put the folder in your terminal default folder,
+   1.2 unzip stemming-1.0.tar, and put the folder in your terminal default folder,
 
-   in terminal:
-   cd stemming-1.0
+   1.3 in terminal: cd stemming-1.0
 
-   python setup.py install
+   1.4 python setup.py install
