@@ -11,3 +11,5 @@ Here are some helpful tips for our project:
    1.3 in terminal: cd stemming-1.0
 
    1.4 python setup.py install
+
+2. python nltk :+1: http://www.nltk.org
