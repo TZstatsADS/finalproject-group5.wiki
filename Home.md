@@ -14,3 +14,4 @@ Here are some helpful tips for our project:
 
 2. python nltk :+1: http://www.nltk.org
 3. Stanford features for relationship: https://web.stanford.edu/class/cs224u/materials/cs224u-2015-relation-extraction.pdf
+4. Textblob package: https://textblob.readthedocs.org/en/dev/
